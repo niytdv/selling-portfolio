@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CYBER CAFÉ — Prof. Portfolio</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Loading Screen -->
+  <div id="loading-screen">
+    <div class="boot-container">
+      <div class="boot-logo">⬡ CYBER CAFÉ OS</div>
+      <div class="boot-text" id="boot-text"></div>
+      <div class="boot-bar-wrap"><div class="boot-bar" id="boot-bar"></div></div>
+      <div class="boot-version">v2.0.77 — Portfolio Edition</div>
+    </div>
+  </div>
+
+  <!-- HUD Overlay -->
+  <div id="hud" class="hidden">
+    <div id="hud-top">
+      <span id="hud-clock">00:00:00</span>
+      <span id="hud-title">CYBER CAFÉ</span>
+      <span id="hud-fps">60 FPS</span>
+    </div>
+    <div id="hud-nav">
+      <button class="nav-btn" data-target="entrance">[ HOME ]</button>
+      <button class="nav-btn" data-target="about">[ ABOUT ]</button>
+      <button class="nav-btn" data-target="projects">[ PROJECTS ]</button>
+      <button class="nav-btn" data-target="skills">[ SKILLS ]</button>
+      <button class="nav-btn" data-target="contact">[ CONTACT ]</button>
+    </div>
+    <div id="hud-hint">CLICK OBJECTS TO EXPLORE · SCROLL TO LOOK AROUND</div>
+  </div>
+
+  <!-- Music Toggle -->
+  <button id="music-btn" class="hidden" title="Toggle Music">♪</button>
+
+  <!-- Back Button -->
+  <button id="back-btn" class="hidden">← BACK</button>
+
+  <!-- Section Panels (appear when zoomed into objects) -->
+  <div id="panel-overlay" class="hidden">
+    <div id="panel-content"></div>
+    <button id="panel-close">✕ CLOSE</button>
+  </div>
+
+  <!-- Mini Game Modal -->
+  <div id="minigame-modal" class="hidden">
+    <div id="minigame-container">
+      <div id="mg-title">⌨ TYPING SPEED TEST</div>
+      <div id="mg-prompt"></div>
+      <textarea id="mg-input" placeholder="Start typing..." spellcheck="false"></textarea>
+      <div id="mg-stats">WPM: <span id="mg-wpm">0</span> | Accuracy: <span id="mg-acc">100</span>%</div>
+      <button id="mg-restart">RESTART</button>
+      <button id="mg-close">CLOSE</button>
+    </div>
+  </div>
+
+  <!-- Canvas -->
+  <canvas id="three-canvas"></canvas>
+
+  <!-- Scripts -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/scene.js"></script>
+  <script src="js/interactions.js"></script>
+  <script src="js/panels.js"></script>
+  <script src="js/minigame.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
